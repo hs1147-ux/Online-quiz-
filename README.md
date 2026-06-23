@@ -163,8 +163,3 @@ Before deploying to production, replace the default `SECRET_KEY` in `settings.py
 - Set `DEBUG = False` and configure `ALLOWED_HOSTS` appropriately for production.
 - Rotate the `SECRET_KEY` before any public deployment.
 
----
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
